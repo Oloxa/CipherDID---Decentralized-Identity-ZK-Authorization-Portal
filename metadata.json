@@ -1,0 +1,6 @@
+{
+  "name": "CipherDID - Decentralized Identity & ZK Authorization Portal",
+  "description": "Next-generation self-sovereign identity (SSI) and zero-knowledge proof (ZKP) authorization platform enabling Web3 protocols, fintech, and enterprise SaaS to authenticate users without central passwords or credential exposure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

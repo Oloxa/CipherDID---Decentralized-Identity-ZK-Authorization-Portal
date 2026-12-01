@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #E2E8F0;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Cyberpunk Neumorphic tactile shadow system */
+.neu-flat {
+  background: #F1F5F9;
+  box-shadow: 6px 6px 14px #CBD5E1, -6px -6px 14px #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.neu-flat-interactive {
+  background: #F1F5F9;
+  box-shadow: 6px 6px 14px #CBD5E1, -6px -6px 14px #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.neu-flat-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 18px #CBD5E1, -8px -8px 18px #FFFFFF;
+}
+
+.neu-flat-interactive:active {
+  transform: translateY(0px);
+  box-shadow: inset 3px 3px 6px #CBD5E1, inset -3px -3px 6px #FFFFFF;
+}
+
+.neu-pressed {
+  background: #E2E8F0;
+  box-shadow: inset 3px 3px 7px #CBD5E1, inset -3px -3px 7px #FFFFFF;
+  border: 1px solid rgba(203, 213, 225, 0.5);
+}
+
+.neu-pill {
+  background: #F1F5F9;
+  box-shadow: 4px 4px 10px #CBD5E1, -4px -4px 10px #FFFFFF;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.neu-pill-active {
+  background: #E2E8F0;
+  box-shadow: inset 2px 2px 5px #CBD5E1, inset -2px -2px 5px #FFFFFF;
+  border: 1px solid rgba(0, 240, 255, 0.5);
+}
+
+/* Obsidian Terminal Inset */
+.obsidian-panel {
+  background: #0F172A;
+  box-shadow: inset 2px 2px 6px rgba(0, 0, 0, 0.7), inset -1px -1px 3px rgba(255, 255, 255, 0.06);
+  border: 1px solid #1E293B;
+}
+
+.obsidian-card {
+  background: #0F172A;
+  box-shadow: 8px 8px 20px rgba(15, 23, 42, 0.18), -6px -6px 14px #FFFFFF;
+  border: 1px solid #1E293B;
+}
+
+/* Laser Cyan & Accent Glows */
+.glow-cyan {
+  box-shadow: 0 0 16px rgba(0, 240, 255, 0.35);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.35);
+}
+
+.glow-crimson {
+  box-shadow: 0 0 16px rgba(239, 68, 68, 0.35);
+}
+
+/* Laser Scanning Line Animation */
+@keyframes laserSweep {
+  0% {
+    top: 0%;
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: 96%;
+    opacity: 0.2;
+  }
+}
+
+.laser-scan-bar {
+  animation: laserSweep 2s ease-in-out infinite alternate;
+}
+
+/* Radar pulse */
+@keyframes radarPulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.radar-pulse-ring {
+  animation: radarPulse 2.5s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+/* Infinite Marquee Animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E2E8F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
+
